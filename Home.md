@@ -1,2 +1,2 @@
-Welcome to the xyz wiki!
-[请参考README.md](https://github.com/wllxyz/xyz/blob/master/README-cn.md)
+[1. 使用文档](How-to-use.md)
+[2. 设计文档](design-doc.md)
