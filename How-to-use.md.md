@@ -18,3 +18,8 @@ wll <xyz文法文件> <输入文件>
 wll <xyz文法文件> <输入文件1> ... <输入文件N>
 
 wll的处理方式都是一致的.
+
+#2. 使用示例
+#2.1 第一个例子 hello-world
+wll hello.xyz hello.in
+[hello.xyz](hello.xyz)
