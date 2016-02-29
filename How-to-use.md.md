@@ -35,4 +35,14 @@ wll [cat.xyz](cat/cat.xyz) [cat.in](cat/cat.xyz) [cat.out](cat/cat.xyz)
 #2.5 第五个例子 去除空格
 wll [remove-spaces.xyz](remove-spaces/remove-spaces.xyz) [remove-spaces.in](remove-spaces/remove-spaces.in) > [remove-spaces.out](remove-spaces/remove-spaces.out)
 
+#2.6 第六个例子 表达式求值
+wll [expression-calculate.xyz](expression3/expression-calculate.xyz) [expression-calculate.in](expression3/expression-calculate.in) > [expression-calculate.out](expression3/expression-calculate.out)
 
+#2.7 第七个例子 函数定义与求值
+wll [function.xyz](function1/function.xyz) [function.in](function1/function.in) [function.out](function1/function.out)
+
+#2.8 第八个例子 函数定义与求值(二)
+wll [function.xyz](function2/function.xyz) [function.in](function2/function.in) [function.out](function2/function.out)
+
+#2.9 第九个例子 pascal语言子集的编译器
+wll [pl1.xyz](pl1/pl1.xyz) [pl1.in](pl1/pl1.in) > [pl1.out](pl1/pl1.out)
