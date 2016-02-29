@@ -21,8 +21,8 @@ wll的处理方式都是一致的.
 
 #2. 使用示例
 #2.1 第一个例子 hello-world
-wll [hello.xyz](hello.xyz) [hello.in](hello.in)
+wll [hello.xyz](hello.xyz) [hello.in](hello.in) > [hello.out](hello.out)
 
 #2.2 第二个例子 中缀表达式转换为后缀表达式
-wll [expression.xyz](expression.xyz) [expression.in](expression.in)
+wll [expression.xyz](expression.xyz) [expression.in](expression.in) > [expression.out](expression.out)
 
