@@ -26,3 +26,9 @@ wll [hello.xyz](hello.xyz) [hello.in](hello.in) > [hello.out](hello.out)
 #2.2 第二个例子 中缀表达式转换为后缀表达式
 wll [expression.xyz](expression.xyz) [expression.in](expression.in) > [expression.out](expression.out)
 
+#2.3 第三个例子 表达式翻译成虚拟机指令
+wll [expression2.xyz](expression2/expression2.xyz) [expression2.in](expression2/expression2.in) > [expression2.out](expression2/expression2.out)
+
+#2.4 第四个例子 cat命令
+wll [cat.xyz](cat/cat.xyz) [cat.in](cat/cat.xyz) [cat.out](cat/cat.xyz)
+
